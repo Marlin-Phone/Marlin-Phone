@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Marlin's GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 33, Total Commits  (last year) : 810, Total PRs: 27, Total Issues: 32, Contributed to (last year): 3</desc>
+        <desc id="descId">Total Stars Earned: 33, Total Commits  (last year) : 801, Total PRs: 27, Total Issues: 33, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 136.06097705680202;
+        stroke-dashoffset: 135.93715974782214;
       }
     }
   
@@ -177,7 +177,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >810</text>
+      >801</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -207,7 +207,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >32</text>
+      >33</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
